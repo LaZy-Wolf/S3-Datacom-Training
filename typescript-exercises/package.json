@@ -1,0 +1,12 @@
+{
+  "name": "s3-typescript-exercises",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo:api": "npm run build && node dist/typed-api-client/demo.js"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
