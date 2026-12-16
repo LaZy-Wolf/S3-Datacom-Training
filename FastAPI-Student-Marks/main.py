@@ -2,10 +2,16 @@ import os
 
 import pymysql
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, Field
 from pymysql.constants import CLIENT
 
 app = FastAPI(title="Student Marks API")
+
+
+@app.get("/", include_in_schema=False)
+def home():
+    return RedirectResponse("/docs")
 
 
 class Marks(BaseModel):
