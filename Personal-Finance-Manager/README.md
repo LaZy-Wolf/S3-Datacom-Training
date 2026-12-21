@@ -51,6 +51,7 @@ python -m pytest
 
 ## Documents
 
+- [API_DOCUMENTATION.md](API_DOCUMENTATION.md): every endpoint with parameters, request and response examples, and errors
 - [MASTER_PLAN.md](MASTER_PLAN.md): scope, data model, API contract and screens
 - [UI_REDESIGN_PLAN.md](UI_REDESIGN_PLAN.md): the visual design system, effects and motion
 - [PROGRESS.md](PROGRESS.md): what was built and verified, step by step

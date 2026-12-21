@@ -76,8 +76,11 @@ def filtered_transactions_query(filters: TransactionFilters, user_id: int) -> Se
     return filters.apply(query, user_id).order_by(Transaction.occurred_on.desc(), Transaction.id.desc())
 
 
+LABEL_OVERRIDES = {"upi": "UPI"}
+
+
 def readable_label(value: str) -> str:
-    return value.replace("_", " ").capitalize()
+    return LABEL_OVERRIDES.get(value, value.replace("_", " ").capitalize())
 
 
 def safe_spreadsheet_text(value: str) -> str:
